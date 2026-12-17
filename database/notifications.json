@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "uid": "demo-user",
+    "id": "notif-demo-001",
+    "title": "Pesanan di-ACC",
+    "body": "Pesanan OTW-3MN8QR telah disetujui admin.",
+    "createdAt": 1797498000000,
+    "read": false
+  },
+  {
+    "uid": "demo-user",
+    "id": "notif-demo-002",
+    "title": "Pesanan ditolak",
+    "body": "Dokumen tidak terbaca jelas, silakan unggah ulang.",
+    "createdAt": 1797397200000,
+    "read": false
+  },
+  {
+    "uid": "demo-user",
+    "id": "notif-demo-003",
+    "title": "Sewa selesai",
+    "body": "Pesanan OTW-9AB4CD selesai. Terima kasih telah menggunakan OTW.in.",
+    "createdAt": 1797397200000,
+    "read": true
+  },
+  {
+    "uid": "demo-user",
+    "id": "notif-demo-004",
+    "title": "Dokumen disetujui",
+    "body": "Dokumen jaminan kamu telah disetujui admin. Selamat, kamu bisa membuat pesanan.",
+    "createdAt": 1797224400000,
+    "read": true
+  }
+]
