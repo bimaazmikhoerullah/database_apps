@@ -1,0 +1,15 @@
+[
+  {
+    "qrisEnabled": true,
+    "qrisImageUrl": "",
+    "qrisMerchantName": "OTW.in",
+    "bankTransferEnabled": true,
+    "bankName": "BCA",
+    "accountNumber": "1234567890",
+    "accountName": "OTW.in Demo",
+    "transferInstructions": "Transfer tepat sampai nominal total, lalu kirim bukti transfer ke admin.",
+    "cashEnabled": true,
+    "cashPoolLocation": "Pool OTW.in",
+    "cashInstructions": "Bayar tunai saat serah terima unit di pool."
+  }
+]
