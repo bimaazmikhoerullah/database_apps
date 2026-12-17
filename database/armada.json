@@ -1,0 +1,50 @@
+[
+  {
+    "id": "armada-brio-001",
+    "name": "Honda Brio",
+    "category": "City Car",
+    "year": 2023,
+    "plate": "B 1234 ABC",
+    "seats": 5,
+    "transmission": "Automatic",
+    "fuel": "Bensin",
+    "hasAc": true,
+    "pricePerDay": 300000,
+    "rating": 4.8,
+    "status": "available",
+    "imageUrl": "",
+    "city": "Jakarta"
+  },
+  {
+    "id": "armada-hrv-001",
+    "name": "Honda HR-V",
+    "category": "SUV",
+    "year": 2022,
+    "plate": "B 9876 DEF",
+    "seats": 5,
+    "transmission": "Automatic",
+    "fuel": "Bensin",
+    "hasAc": true,
+    "pricePerDay": 550000,
+    "rating": 4.9,
+    "status": "available",
+    "imageUrl": "",
+    "city": "Jakarta"
+  },
+  {
+    "id": "armada-avanza-001",
+    "name": "Toyota Avanza",
+    "category": "MPV",
+    "year": 2021,
+    "plate": "B 4567 GHI",
+    "seats": 7,
+    "transmission": "Manual",
+    "fuel": "Bensin",
+    "hasAc": true,
+    "pricePerDay": 350000,
+    "rating": 4.7,
+    "status": "available",
+    "imageUrl": "",
+    "city": "Bandung"
+  }
+]
