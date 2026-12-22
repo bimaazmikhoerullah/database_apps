@@ -1,1 +1,19 @@
-[{"id":"feea4b15-3603-4b7e-a3d7-39e0d26c075a","name":"Supra","category":"MPV","year":1993,"plate":"B 1029 BW","seats":2,"transmission":"Manual","fuel":"Tubro","hasAc":true,"pricePerDay":5000000,"rating":0,"status":"available","imageUrl":"https:\/\/qriqqgpsrmzanfawgige.supabase.co\/storage\/v1\/object\/public\/armada-photos\/feea4b15-3603-4b7e-a3d7-39e0d26c075a.jpg","city":"Jakarta"}]
+[
+  {
+    "id": "feea4b15-3603-4b7e-a3d7-39e0d26c075a",
+    "name": "Supra",
+    "category": "MPV",
+    "year": 1993,
+    "plate": "B 1029 BW",
+    "seats": 2,
+    "transmission": "Manual",
+    "fuel": "Tubro",
+    "hasAc": true,
+    "pricePerDay": 5000000,
+    "rating": 5,
+    "status": "available",
+    "imageUrl": "https:\/\/qriqqgpsrmzanfawgige.supabase.co\/storage\/v1\/object\/public\/armada-photos\/feea4b15-3603-4b7e-a3d7-39e0d26c075a.jpg",
+    "city": "Jakarta",
+    "ratingCount": 1
+  }
+]
