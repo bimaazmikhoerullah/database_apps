@@ -1,0 +1,10 @@
+[
+  {
+    "action": "booking_done",
+    "actor": "Mode Ujian (percepat waktu)",
+    "bookingId": "721bcf61-1c7a-4d83-a010-8cac0d4856f6",
+    "bookingCode": "OTW-5C8T2N",
+    "internalNotes": "Selesai otomatis oleh Mode Ujian (percepat waktu)",
+    "createdAt": 1797959523734
+  }
+]
