@@ -167,5 +167,30 @@
     "rating": 0,
     "createdAt": 1798017723424,
     "updatedAt": 1798017738888
+  },
+  {
+    "id": "87f3c5b2-b588-4b40-9960-e0ed5004b05b",
+    "code": "OTW-TAH944",
+    "userId": "VOHm2v6BGWRPxN2IlexnSYuC6Di2",
+    "renterName": "Nurul Zahra Fatimah",
+    "renterPhone": "",
+    "armadaId": "1b9bd720-013b-5545-972b-e47dd8dd2fec",
+    "carName": "BYD Atto 3",
+    "carImageUrl": "https:\/\/images.pexels.com\/photos\/2920064\/pexels-photo-2920064.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "carYearPlate": "2024 • B 1415 BYD",
+    "startDate": 1797984000000,
+    "days": 1,
+    "tariff": 600000,
+    "serviceFee": 25000,
+    "total": 625000,
+    "paymentMethod": "qris",
+    "paymentStatus": "waiting",
+    "notes": "",
+    "poolLocation": "",
+    "adminNote": "",
+    "stockReserved": true,
+    "rating": 0,
+    "createdAt": 1798020247061,
+    "updatedAt": 1798020247061
   }
 ]
