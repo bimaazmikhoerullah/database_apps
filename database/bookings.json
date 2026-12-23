@@ -139,8 +139,8 @@
     "poolLocation": "",
     "adminNote": "",
     "stockReserved": false,
-    "rating": 0,
+    "rating": 5,
     "createdAt": 1798011910809,
-    "updatedAt": 1798011943767
+    "updatedAt": 1798011966326
   }
 ]
