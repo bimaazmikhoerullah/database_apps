@@ -159,14 +159,14 @@
     "serviceFee": 25000,
     "total": 1150000,
     "paymentMethod": "transfer",
-    "paymentStatus": "waiting",
+    "paymentStatus": "approved",
     "notes": "",
     "poolLocation": "",
     "adminNote": "",
     "stockReserved": true,
     "rating": 0,
     "createdAt": 1798017723424,
-    "updatedAt": 1798017738888
+    "updatedAt": 1798025881632
   },
   {
     "id": "87f3c5b2-b588-4b40-9960-e0ed5004b05b",
