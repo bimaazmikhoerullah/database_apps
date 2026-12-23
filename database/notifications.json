@@ -502,5 +502,13 @@
     "body": "Dokumen jaminan kamu ditangguhkan. Hubungi petugas pool.",
     "createdAt": 1798013564451,
     "read": false
+  },
+  {
+    "uid": "ayRbBHgdltehEYwqdwHQf8UE4JV2",
+    "id": "56ecbc8c-85d9-44d8-863a-fefd9e57ba2c",
+    "title": "Dokumen disetujui",
+    "body": "Dokumen KTP & SIM A kamu disetujui admin.",
+    "createdAt": 1798013633687,
+    "read": false
   }
 ]
