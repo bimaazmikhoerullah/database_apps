@@ -192,5 +192,30 @@
     "rating": 0,
     "createdAt": 1798020247061,
     "updatedAt": 1798020247061
+  },
+  {
+    "id": "307bbd7d-e454-4fc6-b233-ae0af757ed8c",
+    "code": "OTW-ENGS44",
+    "userId": "VOHm2v6BGWRPxN2IlexnSYuC6Di2",
+    "renterName": "Nurul Zahra Fatimah",
+    "renterPhone": "",
+    "armadaId": "3e047c3d-f487-4598-abff-645e0889f893",
+    "carName": "Baru",
+    "carImageUrl": "https:\/\/qriqqgpsrmzanfawgige.supabase.co\/storage\/v1\/object\/public\/armada-photos\/3e047c3d-f487-4598-abff-645e0889f893.jpg",
+    "carYearPlate": "2000 • BSUB KAB",
+    "startDate": 1797984000000,
+    "days": 1,
+    "tariff": 10,
+    "serviceFee": 25000,
+    "total": 25010,
+    "paymentMethod": "cash",
+    "paymentStatus": "waiting",
+    "notes": "",
+    "poolLocation": "Pool OTW.in",
+    "adminNote": "",
+    "stockReserved": true,
+    "rating": 0,
+    "createdAt": 1798020478547,
+    "updatedAt": 1798020478547
   }
 ]
