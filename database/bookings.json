@@ -92,5 +92,30 @@
     "adminNote": "penuh",
     "createdAt": 1797916543895,
     "updatedAt": 1797916559162
+  },
+  {
+    "id": "a4b793ae-8e6f-43c1-9cc9-bbcc1e5b1bcf",
+    "code": "OTW-TR798G",
+    "userId": "t0fkw6Wm2kRz3m2GJyj17m6lUIq1",
+    "renterName": "bima azmi khoerullah",
+    "renterPhone": "",
+    "armadaId": "feea4b15-3603-4b7e-a3d7-39e0d26c075a",
+    "carName": "Supra",
+    "carImageUrl": "https:\/\/qriqqgpsrmzanfawgige.supabase.co\/storage\/v1\/object\/public\/armada-photos\/feea4b15-3603-4b7e-a3d7-39e0d26c075a.jpg",
+    "carYearPlate": "1993 • B 1029 BW",
+    "startDate": 1797984000000,
+    "days": 1,
+    "tariff": 5000000,
+    "serviceFee": 25000,
+    "total": 5025000,
+    "paymentMethod": "qris",
+    "paymentStatus": "waiting",
+    "notes": "",
+    "poolLocation": "",
+    "adminNote": "",
+    "stockReserved": true,
+    "rating": 0,
+    "createdAt": 1798005744571,
+    "updatedAt": 1798005744571
   }
 ]
