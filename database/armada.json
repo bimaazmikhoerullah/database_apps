@@ -17,5 +17,24 @@
     "ratingCount": 1,
     "stock": 1,
     "availableStock": 1
+  },
+  {
+    "id": "3e047c3d-f487-4598-abff-645e0889f893",
+    "name": "Baru",
+    "category": "City Car",
+    "year": 2000,
+    "plate": "BSUB KAB",
+    "seats": 2,
+    "transmission": "Manual",
+    "fuel": "Turbo",
+    "hasAc": true,
+    "pricePerDay": 10,
+    "rating": 0,
+    "status": "available",
+    "imageUrl": "",
+    "city": "Jakarta",
+    "stock": 1,
+    "availableStock": 1,
+    "ratingCount": 0
   }
 ]
