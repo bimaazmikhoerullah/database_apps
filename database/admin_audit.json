@@ -6,5 +6,13 @@
     "bookingCode": "OTW-5C8T2N",
     "internalNotes": "Selesai otomatis oleh Mode Ujian (percepat waktu)",
     "createdAt": 1797959523734
+  },
+  {
+    "action": "booking_done",
+    "actor": "Mode Ujian (percepat waktu)",
+    "bookingId": "a4b793ae-8e6f-43c1-9cc9-bbcc1e5b1bcf",
+    "bookingCode": "OTW-TR798G",
+    "internalNotes": "Selesai otomatis oleh Mode Ujian (percepat waktu)",
+    "createdAt": 1798011651026
   }
 ]
