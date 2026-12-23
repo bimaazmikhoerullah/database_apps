@@ -590,5 +590,13 @@
     "body": "Pesanan OTW-ENGS44 untuk Baru menunggu pembayaran.",
     "createdAt": 1798020485776,
     "read": false
+  },
+  {
+    "uid": "VOHm2v6BGWRPxN2IlexnSYuC6Di2",
+    "id": "d2c95ebf-f44d-4e8b-8b16-dd47f8c00527",
+    "title": "Pesanan dibuat",
+    "body": "Pesanan OTW-SLG8C2 untuk Daihatsu Ayla menunggu pembayaran.",
+    "createdAt": 1798020574877,
+    "read": false
   }
 ]
