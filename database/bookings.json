@@ -142,5 +142,30 @@
     "rating": 5,
     "createdAt": 1798011910809,
     "updatedAt": 1798011966326
+  },
+  {
+    "id": "f8d19d8b-c4bf-4195-8609-3bade5c9e617",
+    "code": "OTW-XRCT6S",
+    "userId": "t0fkw6Wm2kRz3m2GJyj17m6lUIq1",
+    "renterName": "bima azmi khoerullah",
+    "renterPhone": "",
+    "armadaId": "509eaca4-539d-5b89-98ad-d4fbc137aae3",
+    "carName": "Toyota Rush",
+    "carImageUrl": "https:\/\/images.pexels.com\/photos\/707046\/pexels-photo-707046.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "carYearPlate": "2023 • D 8899 RSH",
+    "startDate": 1798070400000,
+    "days": 3,
+    "tariff": 1125000,
+    "serviceFee": 25000,
+    "total": 1150000,
+    "paymentMethod": "transfer",
+    "paymentStatus": "waiting",
+    "notes": "",
+    "poolLocation": "",
+    "adminNote": "",
+    "stockReserved": true,
+    "rating": 0,
+    "createdAt": 1798017723424,
+    "updatedAt": 1798017723424
   }
 ]
