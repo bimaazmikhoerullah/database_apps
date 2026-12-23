@@ -614,5 +614,13 @@
     "body": "Pesanan OTW-ENGS44 telah disetujui admin.",
     "createdAt": 1798020760001,
     "read": false
+  },
+  {
+    "uid": "VOHm2v6BGWRPxN2IlexnSYuC6Di2",
+    "id": "89f69d26-767e-4d33-8ce2-599f2267a220",
+    "title": "Sewa selesai",
+    "body": "Pesanan OTW-ENGS44 selesai. Terima kasih telah menggunakan OTW.in.",
+    "createdAt": 1798020768338,
+    "read": false
   }
 ]
