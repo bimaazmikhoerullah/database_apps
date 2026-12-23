@@ -234,13 +234,13 @@
     "serviceFee": 25000,
     "total": 225000,
     "paymentMethod": "transfer",
-    "paymentStatus": "waiting",
+    "paymentStatus": "rejected",
     "notes": "",
     "poolLocation": "",
-    "adminNote": "",
-    "stockReserved": true,
+    "adminNote": "bencana",
+    "stockReserved": false,
     "rating": 0,
     "createdAt": 1798020562774,
-    "updatedAt": 1798020562774
+    "updatedAt": 1798021041418
   }
 ]
