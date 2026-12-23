@@ -109,13 +109,13 @@
     "serviceFee": 25000,
     "total": 5025000,
     "paymentMethod": "qris",
-    "paymentStatus": "approved",
+    "paymentStatus": "done",
     "notes": "",
     "poolLocation": "",
     "adminNote": "",
-    "stockReserved": true,
+    "stockReserved": false,
     "rating": 0,
     "createdAt": 1798005744571,
-    "updatedAt": 1798011640165
+    "updatedAt": 1798011645558
   }
 ]
