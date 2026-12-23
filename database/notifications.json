@@ -630,5 +630,13 @@
     "body": "bencana",
     "createdAt": 1798021045630,
     "read": false
+  },
+  {
+    "uid": "VOHm2v6BGWRPxN2IlexnSYuC6Di2",
+    "id": "dba4c46e-2ff5-4db0-99f1-19fb0cb2603f",
+    "title": "Dokumen ditolak",
+    "body": "Data tidak lengkap",
+    "createdAt": 1798025820075,
+    "read": false
   }
 ]
