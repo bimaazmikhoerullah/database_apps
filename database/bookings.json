@@ -209,14 +209,14 @@
     "serviceFee": 25000,
     "total": 25010,
     "paymentMethod": "cash",
-    "paymentStatus": "waiting",
+    "paymentStatus": "approved",
     "notes": "",
     "poolLocation": "Pool OTW.in",
     "adminNote": "",
     "stockReserved": true,
     "rating": 0,
     "createdAt": 1798020478547,
-    "updatedAt": 1798020478547
+    "updatedAt": 1798020757563
   },
   {
     "id": "eb9ebbc2-b1e8-4cbd-8b69-830c863a4349",
