@@ -638,5 +638,13 @@
     "body": "Data tidak lengkap",
     "createdAt": 1798025820075,
     "read": false
+  },
+  {
+    "uid": "t0fkw6Wm2kRz3m2GJyj17m6lUIq1",
+    "id": "ee10f544-966d-48c5-8700-a4a610a0d2a4",
+    "title": "Pesanan di-ACC",
+    "body": "Pesanan OTW-XRCT6S telah disetujui admin.",
+    "createdAt": 1798025884278,
+    "read": false
   }
 ]
