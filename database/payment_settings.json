@@ -1,6 +1,6 @@
 [
   {
-    "qrisEnabled": true,
+    "qrisEnabled": false,
     "qrisImageUrl": "",
     "qrisMerchantName": "OTW.in",
     "bankTransferEnabled": true,
