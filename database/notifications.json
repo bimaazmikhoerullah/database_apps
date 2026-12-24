@@ -710,5 +710,13 @@
     "body": "Dokumen jaminan baru dari Nurul menunggu verifikasi admin.",
     "createdAt": 1798083796939,
     "read": false
+  },
+  {
+    "uid": "VOHm2v6BGWRPxN2IlexnSYuC6Di2",
+    "id": "5cd8a61f-f8a4-4526-b39f-e5099cd2a466",
+    "title": "Dokumen disetujui",
+    "body": "Dokumen KTP & SIM A kamu disetujui admin.",
+    "createdAt": 1798084007409,
+    "read": false
   }
 ]
