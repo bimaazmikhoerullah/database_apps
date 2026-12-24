@@ -378,5 +378,24 @@
     "stock": 2,
     "availableStock": 2,
     "ratingCount": 13
+  },
+  {
+    "id": "848471c7-4bc3-4062-b957-a31421cf6816",
+    "name": "Mobil Uji Otomatis",
+    "category": "MPV",
+    "year": 2025,
+    "plate": "B 9999 OTW",
+    "seats": 5,
+    "transmission": "Matik",
+    "fuel": "Bensin",
+    "hasAc": true,
+    "pricePerDay": 100000,
+    "rating": 0,
+    "status": "available",
+    "imageUrl": "",
+    "city": "Jakarta",
+    "stock": 1,
+    "availableStock": 1,
+    "ratingCount": 0
   }
 ]
