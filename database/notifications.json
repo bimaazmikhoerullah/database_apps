@@ -670,5 +670,13 @@
     "body": "Dokumen jaminan kamu sedang diperiksa admin.",
     "createdAt": 1798081430218,
     "read": false
+  },
+  {
+    "uid": "lOYmJLTJ6mhCC1ZfGItFUFZKrpD2",
+    "id": "c92557b3-bbef-4cea-ab3e-f3a06491bb44",
+    "title": "Dokumen baru",
+    "body": "Dokumen jaminan baru dari Uji Otwin Dua menunggu verifikasi admin.",
+    "createdAt": 1798081435512,
+    "read": false
   }
 ]
