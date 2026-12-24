@@ -309,13 +309,13 @@
     "serviceFee": 25000,
     "total": 225000,
     "paymentMethod": "qris",
-    "paymentStatus": "approved",
+    "paymentStatus": "done",
     "notes": "ambil unit pukul 5",
     "poolLocation": "",
     "adminNote": "",
-    "stockReserved": true,
+    "stockReserved": false,
     "rating": 0,
     "createdAt": 1798086347795,
-    "updatedAt": 1798086446892
+    "updatedAt": 1798086467286
   }
 ]
