@@ -790,5 +790,13 @@
     "body": "Dokumen jaminan kamu sedang diperiksa admin.",
     "createdAt": 1798095678248,
     "read": false
+  },
+  {
+    "uid": "lOYmJLTJ6mhCC1ZfGItFUFZKrpD2",
+    "id": "037f81b4-6f4b-4dd7-a3ca-8725a9c1f6b9",
+    "title": "Dokumen baru",
+    "body": "Dokumen jaminan baru dari risma menunggu verifikasi admin.",
+    "createdAt": 1798095690311,
+    "read": false
   }
 ]
