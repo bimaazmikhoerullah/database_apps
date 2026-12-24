@@ -46,5 +46,13 @@
     "bookingCode": "OTW-3PAGVM",
     "internalNotes": "Selesai otomatis oleh Mode Ujian (percepat waktu)",
     "createdAt": 1798086472557
+  },
+  {
+    "action": "booking_done",
+    "actor": "Mode Ujian (percepat waktu)",
+    "bookingId": "b05d096d-2ce7-4be7-81e1-aef48f8345a6",
+    "bookingCode": "OTW-SK68LC",
+    "internalNotes": "Selesai otomatis oleh Mode Ujian (percepat waktu)",
+    "createdAt": 1798095912082
   }
 ]
