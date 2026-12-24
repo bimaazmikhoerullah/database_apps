@@ -29,13 +29,13 @@
     "fuel": "Turbo",
     "hasAc": true,
     "pricePerDay": 10,
-    "rating": 5,
+    "rating": 4,
     "status": "available",
     "imageUrl": "https:\/\/qriqqgpsrmzanfawgige.supabase.co\/storage\/v1\/object\/public\/armada-photos\/3e047c3d-f487-4598-abff-645e0889f893.jpg",
     "city": "Jakarta",
     "stock": 1,
     "availableStock": 1,
-    "ratingCount": 1
+    "ratingCount": 2
   },
   {
     "id": "6c447240-0253-50b5-973e-4cff279b0433",
