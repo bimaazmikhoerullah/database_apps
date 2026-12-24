@@ -143,13 +143,13 @@
     "fuel": "Bensin",
     "hasAc": true,
     "pricePerDay": 325000,
-    "rating": 4.6,
+    "rating": 5,
     "status": "available",
     "imageUrl": "https:\/\/images.pexels.com\/photos\/210019\/pexels-photo-210019.jpeg?auto=compress&cs=tinysrgb&w=800",
     "city": "Bandung",
     "stock": 2,
     "availableStock": 1,
-    "ratingCount": 33
+    "ratingCount": 1
   },
   {
     "id": "7b438661-c96f-50e3-b899-b3107763c609",
