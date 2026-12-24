@@ -334,13 +334,13 @@
     "serviceFee": 25000,
     "total": 350000,
     "paymentMethod": "transfer",
-    "paymentStatus": "waiting",
+    "paymentStatus": "approved",
     "notes": "",
     "poolLocation": "",
     "adminNote": "",
     "stockReserved": true,
     "rating": 0,
     "createdAt": 1798095836979,
-    "updatedAt": 1798095859819
+    "updatedAt": 1798095878125
   }
 ]
