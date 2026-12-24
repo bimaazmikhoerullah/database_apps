@@ -359,13 +359,13 @@
     "serviceFee": 25000,
     "total": 25010,
     "paymentMethod": "qris",
-    "paymentStatus": "waiting",
+    "paymentStatus": "rejected",
     "notes": "",
     "poolLocation": "",
-    "adminNote": "",
-    "stockReserved": true,
+    "adminNote": "Jadwal sudah penuh: Penuh",
+    "stockReserved": false,
     "rating": 0,
     "createdAt": 1798097332914,
-    "updatedAt": 1798097332914
+    "updatedAt": 1798097359761
   }
 ]
