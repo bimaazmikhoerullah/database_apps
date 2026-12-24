@@ -342,5 +342,30 @@
     "rating": 5,
     "createdAt": 1798095836979,
     "updatedAt": 1798095922483
+  },
+  {
+    "id": "e40e27f6-1a13-4842-84d5-0f6ffab8b9dc",
+    "code": "OTW-EDYY8K",
+    "userId": "1jKYxhWJcBXLx1CONSJp53zGfQ33",
+    "renterName": "rismamarisa",
+    "renterPhone": "",
+    "armadaId": "3e047c3d-f487-4598-abff-645e0889f893",
+    "carName": "Baru",
+    "carImageUrl": "https:\/\/qriqqgpsrmzanfawgige.supabase.co\/storage\/v1\/object\/public\/armada-photos\/3e047c3d-f487-4598-abff-645e0889f893.jpg",
+    "carYearPlate": "2000 • BSUB KAB",
+    "startDate": 1798070400000,
+    "days": 1,
+    "tariff": 10,
+    "serviceFee": 25000,
+    "total": 25010,
+    "paymentMethod": "qris",
+    "paymentStatus": "waiting",
+    "notes": "",
+    "poolLocation": "",
+    "adminNote": "",
+    "stockReserved": true,
+    "rating": 0,
+    "createdAt": 1798097332914,
+    "updatedAt": 1798097332914
   }
 ]
