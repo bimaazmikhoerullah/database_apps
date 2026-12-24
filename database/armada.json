@@ -378,5 +378,24 @@
     "stock": 2,
     "availableStock": 2,
     "ratingCount": 13
+  },
+  {
+    "id": "e237e697-cc59-4750-8bb6-49e0813bfdd0",
+    "name": "Toyota",
+    "category": "City Car",
+    "year": 1993,
+    "plate": "B 1920 KW",
+    "seats": 2,
+    "transmission": "Manual",
+    "fuel": "Pertamax Turbo",
+    "hasAc": true,
+    "pricePerDay": 3000000,
+    "rating": 0,
+    "status": "available",
+    "imageUrl": "",
+    "city": "Jakarta",
+    "stock": 5,
+    "availableStock": 5,
+    "ratingCount": 0
   }
 ]
