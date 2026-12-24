@@ -292,5 +292,30 @@
     "rating": 0,
     "createdAt": 1798082971176,
     "updatedAt": 1798082971176
+  },
+  {
+    "id": "8f3c7888-f932-406c-b1a1-9c1c1267e453",
+    "code": "OTW-3PAGVM",
+    "userId": "eEFmwAnWk7QMpxIzA2cvBVnHOCy1",
+    "renterName": "Nurul Zahra Fatimah",
+    "renterPhone": "",
+    "armadaId": "1cb0ae5c-a48e-5150-8c92-d09a58a0c4d6",
+    "carName": "Daihatsu Ayla",
+    "carImageUrl": "https:\/\/images.pexels.com\/photos\/244206\/pexels-photo-244206.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "carYearPlate": "2022 • B 9900 AYL",
+    "startDate": 1798070400000,
+    "days": 1,
+    "tariff": 200000,
+    "serviceFee": 25000,
+    "total": 225000,
+    "paymentMethod": "qris",
+    "paymentStatus": "waiting",
+    "notes": "ambil unit pukul 5",
+    "poolLocation": "",
+    "adminNote": "",
+    "stockReserved": true,
+    "rating": 0,
+    "createdAt": 1798086347795,
+    "updatedAt": 1798086347795
   }
 ]
