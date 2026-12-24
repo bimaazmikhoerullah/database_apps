@@ -38,5 +38,13 @@
     "bookingCode": "OTW-XRCT6S",
     "internalNotes": "Selesai otomatis oleh Mode Ujian (percepat waktu)",
     "createdAt": 1798086465043
+  },
+  {
+    "action": "booking_done",
+    "actor": "Mode Ujian (percepat waktu)",
+    "bookingId": "8f3c7888-f932-406c-b1a1-9c1c1267e453",
+    "bookingCode": "OTW-3PAGVM",
+    "internalNotes": "Selesai otomatis oleh Mode Ujian (percepat waktu)",
+    "createdAt": 1798086472557
   }
 ]
