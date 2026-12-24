@@ -317,5 +317,30 @@
     "rating": 5,
     "createdAt": 1798086347795,
     "updatedAt": 1798086551134
+  },
+  {
+    "id": "b05d096d-2ce7-4be7-81e1-aef48f8345a6",
+    "code": "OTW-SK68LC",
+    "userId": "S30EUyBXkHTFw7WpkcRVt3hKzdB2",
+    "renterName": "risma",
+    "renterPhone": "0896546194646",
+    "armadaId": "651b4229-98a9-541e-bdd9-af3a18b30348",
+    "carName": "Suzuki Ertiga",
+    "carImageUrl": "https:\/\/images.pexels.com\/photos\/210019\/pexels-photo-210019.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "carYearPlate": "2023 • D 3344 ERG",
+    "startDate": 1798588800000,
+    "days": 1,
+    "tariff": 325000,
+    "serviceFee": 25000,
+    "total": 350000,
+    "paymentMethod": "transfer",
+    "paymentStatus": "waiting",
+    "notes": "",
+    "poolLocation": "",
+    "adminNote": "",
+    "stockReserved": true,
+    "rating": 0,
+    "createdAt": 1798095836979,
+    "updatedAt": 1798095836979
   }
 ]
