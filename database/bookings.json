@@ -267,5 +267,30 @@
     "rating": 0,
     "createdAt": 1798072907197,
     "updatedAt": 1798072907197
+  },
+  {
+    "id": "27375c0a-02fe-44d0-8e57-277917076d81",
+    "code": "OTW-9BZS7S",
+    "userId": "MhYMPy8JWUXrN2KkzrqyDkLU7sr1",
+    "renterName": "Uji Otwin Dua",
+    "renterPhone": "081234567890",
+    "armadaId": "651b4229-98a9-541e-bdd9-af3a18b30348",
+    "carName": "Suzuki Ertiga",
+    "carImageUrl": "https:\/\/images.pexels.com\/photos\/210019\/pexels-photo-210019.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "carYearPlate": "2023 • D 3344 ERG",
+    "startDate": 1798070400000,
+    "days": 1,
+    "tariff": 325000,
+    "serviceFee": 25000,
+    "total": 350000,
+    "paymentMethod": "qris",
+    "paymentStatus": "waiting",
+    "notes": "",
+    "poolLocation": "",
+    "adminNote": "",
+    "stockReserved": true,
+    "rating": 0,
+    "createdAt": 1798082971176,
+    "updatedAt": 1798082971176
   }
 ]
