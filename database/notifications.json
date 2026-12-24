@@ -702,5 +702,13 @@
     "body": "Dokumen jaminan kamu sedang diperiksa admin.",
     "createdAt": 1798083792273,
     "read": false
+  },
+  {
+    "uid": "lOYmJLTJ6mhCC1ZfGItFUFZKrpD2",
+    "id": "8247f44d-5de5-45e6-ae54-a4de1df721be",
+    "title": "Dokumen baru",
+    "body": "Dokumen jaminan baru dari Nurul menunggu verifikasi admin.",
+    "createdAt": 1798083796939,
+    "read": false
   }
 ]
