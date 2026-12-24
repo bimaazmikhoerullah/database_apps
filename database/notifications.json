@@ -798,5 +798,13 @@
     "body": "Dokumen jaminan baru dari risma menunggu verifikasi admin.",
     "createdAt": 1798095690311,
     "read": false
+  },
+  {
+    "uid": "S30EUyBXkHTFw7WpkcRVt3hKzdB2",
+    "id": "24e8bc9c-d7af-40ee-8545-c9b3eae9b0b1",
+    "title": "Dokumen disetujui",
+    "body": "Dokumen KTP & SIM A kamu disetujui admin.",
+    "createdAt": 1798095743119,
+    "read": false
   }
 ]
