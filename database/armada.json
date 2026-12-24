@@ -389,7 +389,7 @@
     "transmission": "Matik",
     "fuel": "Bensin",
     "hasAc": true,
-    "pricePerDay": 100000,
+    "pricePerDay": 120000,
     "rating": 0,
     "status": "available",
     "imageUrl": "https:\/\/qriqqgpsrmzanfawgige.supabase.co\/storage\/v1\/object\/public\/armada-photos\/848471c7-4bc3-4062-b957-a31421cf6816.jpg",
