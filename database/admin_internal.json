@@ -1,7 +1,7 @@
 [
   {
     "key": "test_clock",
-    "offsetMs": 0,
-    "updatedAt": 1798024235429
+    "offsetMs": 345600000,
+    "updatedAt": 1798086456897
   }
 ]
