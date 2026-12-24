@@ -878,5 +878,13 @@
     "body": "Data tidak lengkap",
     "createdAt": 1798097245360,
     "read": false
+  },
+  {
+    "uid": "1jKYxhWJcBXLx1CONSJp53zGfQ33",
+    "id": "fc7d3af7-69dd-4ae0-a2f2-6b59905a956a",
+    "title": "Dokumen disetujui",
+    "body": "Dokumen KTP & SIM A kamu disetujui admin.",
+    "createdAt": 1798097308931,
+    "read": false
   }
 ]
