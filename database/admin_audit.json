@@ -30,5 +30,13 @@
     "bookingCode": "OTW-ENGS44",
     "internalNotes": "Selesai otomatis oleh Mode Ujian (percepat waktu)",
     "createdAt": 1798020770548
+  },
+  {
+    "action": "booking_done",
+    "actor": "Mode Ujian (percepat waktu)",
+    "bookingId": "f8d19d8b-c4bf-4195-8609-3bade5c9e617",
+    "bookingCode": "OTW-XRCT6S",
+    "internalNotes": "Selesai otomatis oleh Mode Ujian (percepat waktu)",
+    "createdAt": 1798086465043
   }
 ]
