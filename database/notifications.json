@@ -718,5 +718,13 @@
     "body": "Dokumen KTP & SIM A kamu disetujui admin.",
     "createdAt": 1798084007409,
     "read": false
+  },
+  {
+    "uid": "eEFmwAnWk7QMpxIzA2cvBVnHOCy1",
+    "id": "71e91877-12bd-4f59-a4aa-7b4c5d6a4987",
+    "title": "Dokumen dikirim",
+    "body": "Dokumen jaminan kamu sedang diperiksa admin.",
+    "createdAt": 1798086089478,
+    "read": false
   }
 ]
